@@ -139,7 +139,7 @@ a
 {
     font-size: 22px;
 }
-#BeatAMoose, #BeatYourFears, #ApeInSpace, #Ship, #Casino
+#BeatAMoose, #BeatYourFears, #ApeInSpace, #Ship, #Casino, #Lost
 {
     display: flex;
     flex-direction: row;
@@ -154,7 +154,7 @@ a
     flex-basis: 20%;
     padding: 10px;
 }
-#BeatAMoose:hover, #BeatYourFears:hover, #ApeInSpace:hover, #Ship:hover, #Casino:hover
+#BeatAMoose:hover, #BeatYourFears:hover, #ApeInSpace:hover, #Ship:hover, #Casino:hover, #Lost:hover
 {
 
     box-shadow: 0px 0px 3px 3px rgb(150, 42, 0);
